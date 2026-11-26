@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal ID Card Generator</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container py-5">
+
+        <h1 class="text-center mb-3">
+            Personal ID Card Generator
+        </h1>
+
+        <p class="text-center">
+            Create Your Professional ID Card
+        </p>
+
+        <div class="row justify-content-center">
+
+            <!-- ID Form -->
+            <div class="col-md-6">
+
+                <div class="card p-4 shadow">
+
+                    <h3 class="text-center mb-4">
+                        Enter Your Details
+                    </h3>
+
+                    <form id="idForm">
+
+                        <label class="form-label">Full Name</label>
+                        <input type="text" id="name" class="form-control mb-3" placeholder="Enter your name">
+
+                        <label class="form-label">ID Number</label>
+                        <input type="text" id="idNumber" class="form-control mb-3" placeholder="Enter ID number">
+
+                        <label class="form-label">Course / Designation</label>
+                        <input type="text" id="course" class="form-control mb-3" placeholder="Enter course">
+
+                        <label class="form-label">College / Organization</label>
+                        <input type="text" id="college" class="form-control mb-3" placeholder="Enter college name">
+
+                        <label class="form-label">Email Address</label>
+                        <input type="email" id="email" class="form-control mb-3" placeholder="Enter email">
+
+                        <label class="form-label">Upload Photo</label>
+                        <input type="file" id="photo" class="form-control mb-3" accept="image/*">
+
+                        <button type="button" class="btn btn-primary w-100" onclick="generateCard()">
+                            Generate ID Card
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Generated ID Card -->
+        <div id="idCard" class="mt-5 text-center">
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

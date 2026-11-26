@@ -1,0 +1,54 @@
+/* Basic Styling */
+body {
+    background: linear-gradient(135deg, #e0eafc, #cfdef3);
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+/* Main Heading */
+h1 {
+    color: #173b70;
+    font-weight: bold;
+}
+
+p {
+    color: #555;
+    font-size: 17px;
+}
+
+/* Form Card */
+.card {
+    border: none;
+    border-radius: 18px;
+    background: white;
+}
+
+/* Form Heading */
+.card h3 {
+    color: #173b70;
+    font-weight: bold;
+}
+
+/* Input Fields */
+.form-control {
+    border-radius: 8px;
+    padding: 11px;
+}
+
+.form-control:focus {
+    border-color: #2864b4;
+    box-shadow: 0 0 5px rgba(40, 100, 180, 0.3);
+}
+
+/* Generate Button */
+.btn-primary {
+    background: linear-gradient(90deg, #173b70, #3478d4);
+    border: none;
+    padding: 12px;
+    border-radius: 9px;
+    font-weight: bold;
+}
+
+.btn-primary:hover {
+    background: #102b52;
+}
